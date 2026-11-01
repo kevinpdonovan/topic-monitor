@@ -1,52 +1,52 @@
 {
-  "run": "2026-10-05",
-  "run_at": "2026-10-05T13:18:05.716219+00:00",
+  "run": "2026-11-01",
+  "run_at": "2026-11-01T11:53:45.999332+00:00",
   "sources": [
     {
-      "count": 150,
-      "fail_streak": 0,
-      "note": "",
-      "ok": true,
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
       "source": "openalex:central bank digital currency"
     },
     {
-      "count": 150,
-      "fail_streak": 0,
-      "note": "",
-      "ok": true,
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
       "source": "openalex:CBDC retail payments"
     },
     {
-      "count": 150,
-      "fail_streak": 0,
-      "note": "",
-      "ok": true,
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
       "source": "openalex:CBDC wholesale cross-border"
     },
     {
-      "count": 150,
-      "fail_streak": 0,
-      "note": "",
-      "ok": true,
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
       "source": "openalex:digital euro design"
     },
     {
-      "count": 150,
-      "fail_streak": 0,
-      "note": "",
-      "ok": true,
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
       "source": "openalex:e-CNY digital yuan"
     },
     {
       "count": 0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "note": "HTTP 429 rate-limited",
       "ok": false,
       "source": "gdelt:central bank digital currency"
     },
     {
       "count": 0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "note": "HTTP 429 rate-limited",
       "ok": false,
       "source": "gdelt:CBDC pilot"
@@ -94,14 +94,14 @@
       "source": "outlet_rss:ledgerinsights"
     },
     {
-      "count": 0,
+      "count": 9,
       "fail_streak": 0,
-      "note": "no matches yet (0 entries, expected for a quiet alert)",
+      "note": "",
       "ok": true,
       "source": "google_alerts:cbdc-core"
     },
     {
-      "count": 157,
+      "count": 69,
       "fail_streak": 0,
       "note": "",
       "ok": true,
@@ -109,9 +109,9 @@
     }
   ],
   "stats": {
-    "items_total": 1108,
-    "sources_failing": 2,
-    "sources_ok": 13,
+    "items_total": 529,
+    "sources_failing": 7,
+    "sources_ok": 8,
     "sources_total": 15
   }
 }

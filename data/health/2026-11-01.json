@@ -1,0 +1,117 @@
+{
+  "run": "2026-11-01",
+  "run_at": "2026-11-01T11:53:45.999332+00:00",
+  "sources": [
+    {
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
+      "source": "openalex:central bank digital currency"
+    },
+    {
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
+      "source": "openalex:CBDC retail payments"
+    },
+    {
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
+      "source": "openalex:CBDC wholesale cross-border"
+    },
+    {
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
+      "source": "openalex:digital euro design"
+    },
+    {
+      "count": 50,
+      "fail_streak": 1,
+      "note": "HTTP 401",
+      "ok": false,
+      "source": "openalex:e-CNY digital yuan"
+    },
+    {
+      "count": 0,
+      "fail_streak": 5,
+      "note": "HTTP 429 rate-limited",
+      "ok": false,
+      "source": "gdelt:central bank digital currency"
+    },
+    {
+      "count": 0,
+      "fail_streak": 5,
+      "note": "HTTP 429 rate-limited",
+      "ok": false,
+      "source": "gdelt:CBDC pilot"
+    },
+    {
+      "count": 50,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:bis-speeches"
+    },
+    {
+      "count": 15,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:ecb-press"
+    },
+    {
+      "count": 100,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:atlantic-council"
+    },
+    {
+      "count": 10,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:cepr-voxeu"
+    },
+    {
+      "count": 25,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:coindesk"
+    },
+    {
+      "count": 1,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "outlet_rss:ledgerinsights"
+    },
+    {
+      "count": 9,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "google_alerts:cbdc-core"
+    },
+    {
+      "count": 69,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
+      "source": "ai_score"
+    }
+  ],
+  "stats": {
+    "items_total": 529,
+    "sources_failing": 7,
+    "sources_ok": 8,
+    "sources_total": 15
+  }
+}
