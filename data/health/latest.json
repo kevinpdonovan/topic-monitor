@@ -1,54 +1,54 @@
 {
-  "run": "2026-11-01",
-  "run_at": "2026-11-01T11:53:45.999332+00:00",
+  "run": "2026-12-01",
+  "run_at": "2026-12-01T23:58:30.777398+00:00",
   "sources": [
     {
       "count": 50,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "note": "HTTP 401",
       "ok": false,
       "source": "openalex:central bank digital currency"
     },
     {
       "count": 50,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "note": "HTTP 401",
       "ok": false,
       "source": "openalex:CBDC retail payments"
     },
     {
       "count": 50,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "note": "HTTP 401",
       "ok": false,
       "source": "openalex:CBDC wholesale cross-border"
     },
     {
       "count": 50,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "note": "HTTP 401",
       "ok": false,
       "source": "openalex:digital euro design"
     },
     {
       "count": 50,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "note": "HTTP 401",
       "ok": false,
       "source": "openalex:e-CNY digital yuan"
     },
     {
       "count": 0,
-      "fail_streak": 5,
-      "note": "HTTP 429 rate-limited",
-      "ok": false,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
       "source": "gdelt:central bank digital currency"
     },
     {
       "count": 0,
-      "fail_streak": 5,
-      "note": "HTTP 429 rate-limited",
-      "ok": false,
+      "fail_streak": 0,
+      "note": "",
+      "ok": true,
       "source": "gdelt:CBDC pilot"
     },
     {
@@ -94,14 +94,14 @@
       "source": "outlet_rss:ledgerinsights"
     },
     {
-      "count": 9,
+      "count": 20,
       "fail_streak": 0,
       "note": "",
       "ok": true,
       "source": "google_alerts:cbdc-core"
     },
     {
-      "count": 69,
+      "count": 96,
       "fail_streak": 0,
       "note": "",
       "ok": true,
@@ -109,9 +109,9 @@
     }
   ],
   "stats": {
-    "items_total": 529,
-    "sources_failing": 7,
-    "sources_ok": 8,
+    "items_total": 567,
+    "sources_failing": 5,
+    "sources_ok": 10,
     "sources_total": 15
   }
 }
